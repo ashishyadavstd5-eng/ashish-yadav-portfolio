@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Ashish Yadav - Web Developer Portfolio">
+  <title>Ashish Yadav | Web Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="brand" href="#home">AY<span>.</span></a>
+      <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+      <div class="nav-links">
+        <a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#contact" class="nav-cta">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero container" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="status-dot"></span> OPEN TO LEARNING & OPPORTUNITIES</p>
+        <h1>Hi, I'm <span>Ashish Yadav.</span><br> I build for the web.</h1>
+        <p class="hero-text">A web development learner focused on creating clean, responsive and user-friendly websites with HTML, CSS and JavaScript.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#projects">Explore my work <span>↗</span></a>
+          <a class="button button-secondary" href="#contact">Get in touch</a>
+        </div>
+        <div class="quick-facts"><span>📍 India</span><span>💻 Front-End Development</span></div>
+      </div>
+      <div class="hero-art" aria-label="Decorative code illustration">
+        <div class="glow"></div>
+        <div class="code-window">
+          <div class="window-top"><i></i><i></i><i></i><span>developer.js</span></div>
+          <pre><code><b>const</b> developer = {
+  name: <em>"Ashish Yadav"</em>,
+  skills: [
+    <em>"HTML"</em>,
+    <em>"CSS"</em>,
+    <em>"JavaScript"</em>
+  ],
+  mindset: <em>"Always learning"</em>
+};
+
+developer.build();<span class="cursor">|</span></code></pre>
+        </div>
+        <div class="floating-tag tag-one"> &lt;/&gt; Clean code</div>
+        <div class="floating-tag tag-two">✦ Creative ideas</div>
+      </div>
+    </section>
+
+    <section class="section container" id="about">
+      <div class="section-heading"><p class="eyebrow">A LITTLE ABOUT ME</p><h2>Curious mind. <span>Creative builder.</span></h2></div>
+      <div class="about-card">
+        <div class="about-mark">AY<span>.</span></div>
+        <div><p>I’m Ashish, an aspiring web developer who enjoys turning ideas into simple and useful digital experiences. I’m currently strengthening my front-end skills and building projects to learn through practice.</p><p>My current focus is writing structured HTML, styling responsive layouts with CSS, and adding meaningful interactions with JavaScript.</p></div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="skills">
+      <div class="container">
+        <div class="section-heading"><p class="eyebrow">WHAT I WORK WITH</p><h2>My <span>skills.</span></h2><p class="section-intro">The technologies I’m currently learning and using in my projects.</p></div>
+        <div class="skill-grid">
+          <article class="skill-card"><div class="skill-icon orange">5</div><h3>HTML5</h3><p>Semantic structure and accessible page content.</p></article>
+          <article class="skill-card"><div class="skill-icon blue">✳</div><h3>CSS3</h3><p>Responsive layouts, styling and visual polish.</p></article>
+          <article class="skill-card"><div class="skill-icon yellow">JS</div><h3>JavaScript</h3><p>Interactive elements and dynamic behaviour.</p></article>
+          <article class="skill-card"><div class="skill-icon purple">▦</div><h3>Responsive Design</h3><p>Layouts that adapt to mobile, tablet and desktop.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container" id="projects">
+      <div class="section-heading"><p class="eyebrow">SELECTED WORK</p><h2>Projects in <span>progress.</span></h2><p class="section-intro">A growing collection of practice projects. Replace these cards with your real work as you complete it.</p></div>
+      <div class="project-grid">
+        <article class="project-card">
+          <div class="project-visual portfolio-visual"><span>01 / WEB</span><div class="mini-browser"><div></div><div></div><div></div><strong>My Portfolio</strong><small>Ideas into interfaces.</small></div></div>
+          <div class="project-info"><div class="project-meta"><span>PERSONAL PROJECT</span><span class="in-progress">IN PROGRESS</span></div><h3>Personal Portfolio Website</h3><p>A responsive portfolio to introduce myself, highlight my skills and share future projects.</p><div class="chips"><span>HTML</span><span>CSS</span><span>JavaScript</span></div></div>
+        </article>
+        <article class="project-card project-placeholder">
+          <div class="placeholder-art"><span>+</span><p>YOUR NEXT PROJECT</p></div>
+          <div class="project-info"><div class="project-meta"><span>COMING NEXT</span></div><h3>More work coming soon</h3><p>I’m continuing to build and learn. New projects will be added here as they are completed.</p><div class="chips"><span>Learning</span><span>Building</span></div></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="contact-section" id="contact">
+      <div class="container contact-inner">
+        <p class="eyebrow">LET'S CONNECT</p><h2>Have an idea?<br><span>Let’s build something.</span></h2>
+        <p>I'm open to connecting with fellow learners, developers and people working on interesting ideas.</p>
+        <a class="button button-primary" href="mailto:your.email@example.com">Email me <span>↗</span></a>
+        <p class="edit-note">Before publishing: replace the sample email and add your real GitHub and LinkedIn profile links in the footer.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner"><a class="brand" href="#home">AY<span>.</span></a><p>Designed & built by Ashish Yadav · <span id="year"></span></p><div class="footer-links"><a href="https://github.com/" target="_blank" rel="noreferrer">GitHub ↗</a><a href="https://www.linkedin.com/" target="_blank" rel="noreferrer">LinkedIn ↗</a></div></div>
+  </footer>
+</body>
+</html>
